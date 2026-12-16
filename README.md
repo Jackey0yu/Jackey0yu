@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Jackey 👋
 
-<!--
-**Jackey0yu/Jackey0yu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie developer building AI tools and automation workflows. I like turning messy, repetitive work into small tools that just run.
 
-Here are some ideas to get you started:
+## What I do
+- 🤖 **AI agents & LLM tooling** — wiring models into real workflows
+- 🎬 **Generative media pipelines** — image/video generation at scale
+- 🛠️ **Automation** — scripts, bots, and glue code that saves hours
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I reach for
+Python · TypeScript · Docker · Linux · GCP · GitHub Actions
+
+## Currently
+- Building in public — new tools landing here soon
+- Exploring agent-driven development
